@@ -6,7 +6,7 @@
   </p>
 </p>
 
-<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=engineering-leadership-primer">Check your interview answer</a> &nbsp;|&nbsp; <strong>Weekly drills:</strong> <a href="https://valenx.org/pass?utm_source=github&utm_medium=readme&utm_campaign=engineering-leadership-primer">Interview Pass, $19/mo</a></p>
+<p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=engineering-leadership-primer">Check your interview answer</a> &nbsp;|&nbsp; <strong>Weekly drills:</strong> <a href="https://valenx.org/pass?utm_source=github&utm_medium=readme&utm_campaign=engineering-leadership-primer&utm_content=engineering-leadership-primer_L9">Interview Pass, $19/mo</a></p>
 
 <p align="center">
   <a href="https://github.com/Johnnnmai/engineering-leadership-primer/stargazers"><img src="https://img.shields.io/github/stars/Johnnnmai/engineering-leadership-primer?style=social" alt="GitHub Stars"></a>
@@ -31,15 +31,15 @@ Everything here is based on real data: 1,680+ actual job descriptions, real inte
 
 This repo exists to become the go-to resource for engineering management careers - role analysis, interview questions, career transition paths, portfolio strategy, and curated resources. All in one place. All backed by data.
 
-Star this repo to keep an eye on updates. Visit [valenx.org](https://valenx.org/) for more EM career resources.
+Star this repo to keep an eye on updates. Visit [valenx.org](https://valenx.org/?utm_source=github&utm_medium=readme&utm_content=engineering-leadership-primer_L34) for more EM career resources.
 
 ---
 
 ### 📘 Sponsored by
 
-[The 0→1 EM Interview Playbook](https://valenx.org/books/em) - Frameworks for People Leadership, Technical Strategy, and Team Building. Built from 200+ real EM interview loops at Google, Amazon, Meta, Apple.
+[The 0→1 EM Interview Playbook](https://valenx.org/books/em?utm_source=github&utm_medium=readme&utm_content=engineering-leadership-primer_L40) - Frameworks for People Leadership, Technical Strategy, and Team Building. Built from 200+ real EM interview loops at Google, Amazon, Meta, Apple.
 
-<a href="https://valenx.org/books/em"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0H259JRYG"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
+<a href="https://valenx.org/books/em?utm_source=github&utm_medium=readme&utm_content=engineering-leadership-primer_L42"><img src="https://img.shields.io/badge/Amazon_Kindle-$9.99-orange?style=for-the-badge&logo=amazon" alt="Get on Amazon"></a> <a href="https://www.amazon.com/dp/B0H259JRYG"><img src="https://img.shields.io/badge/Free_with-Kindle_Unlimited-blue?style=for-the-badge&logo=amazon" alt="Free with KU"></a>
 
 ---
 
@@ -180,7 +180,7 @@ MIT License - see [LICENSE](LICENSE) for details.
 ---
 
 <p align="center">
-  <a href="https://valenx.org/books/em">📘 The 0→1 EM Interview Playbook</a>
+  <a href="https://valenx.org/books/em?utm_source=github&utm_medium=readme&utm_content=engineering-leadership-primer_L183">📘 The 0→1 EM Interview Playbook</a>
   <br/><br/>
   If this helped, <a href="https://github.com/Johnnnmai/engineering-leadership-primer/stargazers">leave a ⭐</a>
 </p>
