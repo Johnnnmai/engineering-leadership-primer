@@ -6,6 +6,8 @@
   </p>
 </p>
 
+> 📥 **Free by email, no checkout:** [PM + TPM Interview Checklists (2 one-page PDFs)](https://valenx.org/bonus?m=pm-tpm-checklists&utm_source=github&utm_medium=readme&utm_campaign=vxbox1126&utm_content=engineering-leadership-primer). Instant download, one confirm email, unsubscribe anytime.
+
 <p align="center"><strong>Free:</strong> <a href="https://johnnnmai.github.io/ai-engineer-interview-questions/answer-check/?utm_source=github&utm_medium=readme&utm_campaign=engineering-leadership-primer">Check your interview answer</a> &nbsp;|&nbsp; <strong>Weekly drills:</strong> <a href="https://valenx.org/pass?utm_source=github&utm_medium=readme&utm_campaign=engineering-leadership-primer&utm_content=engineering-leadership-primer_L9">Interview Pass, $19/mo</a></p>
 
 <p align="center">
