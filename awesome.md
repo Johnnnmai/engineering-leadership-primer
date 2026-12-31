@@ -34,7 +34,7 @@ This is the list of resources I used while researching content for the [EM Inter
 
 ## Interview Question Collections
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).
 
 - [Exponent: 100+ EM Interview Questions](https://www.tryexponent.com/questions/engineering-manager) - people management, technical strategy, behavioral
 - [IGotAnOffer: Top 50 EM Interview Questions](https://igotanoffer.com/en/advice/top-engineering-manager-interview-questions) - categorized by round type

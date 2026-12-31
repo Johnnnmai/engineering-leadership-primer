@@ -52,4 +52,4 @@ You understand the work your team does at a deep level. When an engineer says "t
 
 The challenge: learning to let go. Your instinct will be to solve problems yourself because you can do it faster. The job is to build a team that can solve problems without you.
 
-For a structured approach to EM interviews including people management scenarios and system design for managers, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured approach to EM interviews including people management scenarios and system design for managers, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).

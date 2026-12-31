@@ -2,7 +2,7 @@
 
 A 4-part event series on engineering management careers, hosted by [Alexey Grigorev](https://github.com/alexeygrigorev) through [Maven](https://maven.com/) and [AI Shipping Labs](https://aishippinglabs.com/).
 
-Companion resource: These webinars pair well with [The 0→1 EM Interview Playbook](https://valenx.org/books/em) - a data-driven field guide covering the same topics in depth: role definition, interview prep, and career strategy for EM candidates.
+Companion resource: These webinars pair well with [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG) - a data-driven field guide covering the same topics in depth: role definition, interview prep, and career strategy for EM candidates.
 
 | # | Webinar | Date | Status |
 |---|---------|------|--------|
