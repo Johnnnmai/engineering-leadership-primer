@@ -2,7 +2,7 @@
 
 Analysis of what engineering managers actually do, based on 980+ job descriptions from major job boards (January 2026).
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).
 
 ## Contents
 

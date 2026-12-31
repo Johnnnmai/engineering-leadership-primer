@@ -8,7 +8,7 @@
 
 The EM hiring landscape blends people leadership assessment with technical evaluation. By examining real candidate experiences from Reddit and X, this session prepares participants for the EM screening reality.
 
-For a comprehensive breakdown of EM interview formats, question banks, and preparation strategies, see [The 0→1 EM Interview Playbook](https://valenx.org/books/em) - chapters on interview process and management case study execution cover these topics with worked examples.
+For a comprehensive breakdown of EM interview formats, question banks, and preparation strategies, see [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG) - chapters on interview process and management case study execution cover these topics with worked examples.
 
 ## Topics Covered
 

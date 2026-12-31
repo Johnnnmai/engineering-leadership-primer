@@ -52,4 +52,4 @@ You understand engineering leadership at a deep level. You can evaluate technica
 
 Your challenge: letting go of being the primary technical decision-maker. As an EM, your job is to develop the next generation of tech leads - people who can make the same quality decisions you would, without you in the room.
 
-For a structured approach to EM interviews, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured approach to EM interviews, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).

@@ -48,4 +48,4 @@ TPMs and EMs share significant overlap in delivery management, stakeholder commu
 
 You understand how engineering organizations work at a systemic level. You know how to manage dependencies, mitigate risks, and communicate status to leadership. This operational awareness is extremely valuable in EM roles, especially at companies with complex engineering organizations where cross-team coordination is a major challenge.
 
-For a structured approach to EM interviews, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured approach to EM interviews, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).

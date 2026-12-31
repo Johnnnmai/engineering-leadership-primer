@@ -43,7 +43,7 @@ From 50+ EM interviews at top companies:
 - Technical depth is a multiplier, not a requirement. EMs who can participate meaningfully in design reviews have an advantage, but nobody expects you to whiteboard a distributed system from scratch
 - Builder mindset matters for EMs too. Strong opinions on how to build engineering culture, staying current with management practices and industry trends
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).
 
 
 ## Portfolio Strategy

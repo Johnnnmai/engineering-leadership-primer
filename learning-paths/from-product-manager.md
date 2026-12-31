@@ -48,4 +48,4 @@ PMs and EMs share many responsibilities: cross-functional alignment, stakeholder
 
 You understand the business context that most first-time EMs lack. You can connect engineering work to customer outcomes, articulate technical investments in business terms, and navigate organizational politics. This makes you effective in stakeholder conversations, budget discussions, and roadmap alignment from day one.
 
-For a structured approach to EM interviews, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured approach to EM interviews, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).

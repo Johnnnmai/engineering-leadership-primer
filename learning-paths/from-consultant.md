@@ -64,7 +64,7 @@ Consulting teaches you to structure ambiguous problems, communicate with senior 
 6. Build engineering culture awareness - participate in code reviews, retros, and incident response
 7. Deploy your consulting skills - stakeholder management, organizational design, executive communication
 
-For a structured approach to EM interviews with 200+ real examples, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured approach to EM interviews with 200+ real examples, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).
 
 
 ## Timeline

@@ -122,4 +122,4 @@ From interviews and hiring manager observations:
 - Include your decision-making rationale. Hiring managers want to see your judgment, not just your actions.
 - Published writing signals engagement. A blog post about your hiring philosophy or team-building approach demonstrates that you think deeply about management.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).

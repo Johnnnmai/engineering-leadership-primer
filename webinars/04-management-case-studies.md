@@ -14,4 +14,4 @@ Management case studies are where your ability to analyze complex leadership sce
 2. Scenario walkthrough - deconstructing real-world management cases (team turnarounds, reorgs, incident response, delivery recovery) and analyzing effective approaches with trade-offs
 3. End-to-end management analysis - building a complete response for management scenario questions, emphasizing structured thinking, stakeholder awareness, and people-centered decision-making
 
-Practice resource: [The 0→1 EM Interview Playbook](https://valenx.org/books/em) includes a full chapter on management case study execution with real examples, evaluation rubrics, and common pitfalls that cost candidates offers.
+Practice resource: [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG) includes a full chapter on management case study execution with real examples, evaluation rubrics, and common pitfalls that cost candidates offers.

@@ -2,7 +2,7 @@
 
 What to learn and in what order, based on skill demand from 980+ EM job descriptions and real hiring data across FAANG, growth-stage, and Series A companies.
 
-For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://valenx.org/books/em).
+For a structured deep-dive with 200+ real interview examples, check out [The 0→1 EM Interview Playbook](https://www.amazon.com/dp/B0H259JRYG).
 
 
 ## Core Skills
